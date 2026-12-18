@@ -1,0 +1,13 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Yerel veritabanı
+data/
+
+# Ortam değişkenleri
+.env*
+
+.DS_Store
